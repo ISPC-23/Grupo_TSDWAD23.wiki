@@ -6,3 +6,5 @@ Integrantes del Grupo_TSDWAD23:
 * **Barletta Fernando Javier**  - ferbarletta@gmail.com     - Ferbarletta
 
 * **Ancillotti Lautaro Nahuel** - lnancillotti@gmail.com    - lnancillotti
+
+* **Candela Esperanza Blanco** - candela.esperanza@hotmail.com    - candeEsperanza
