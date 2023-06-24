@@ -10,3 +10,5 @@ Integrantes del Grupo_TSDWAD23:
 * **Candela Esperanza Blanco**  - candela.esperanza@hotmail.com - candeEsperanza
 
 * **Burany Santiago**           - santiburanyy@hotmail.com.ar   - SantiBJB
+
+* **Cabrera Veronica Soledad** - informaticavc.30@gmail.com     - Verosolc30
